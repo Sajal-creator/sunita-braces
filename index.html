@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sunita Braces Multispeciality Dental Clinic — Indore</title>
+<meta name="description" content="Sunita Braces Multispeciality Dental Clinic, Indore — expert orthodontics, braces consultation, routine &amp; restorative care by Dr. Sunita, Anil Nagar MR-9.">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --dark:     #0B2233;
+    --d2:       #122D42;
+    --d3:       #1A3F5A;
+    --white:    #EEF4F8;
+    --warmgray: #C4D4E0;
+    --midgray:  #7A9AB0;
+    /* Sunita accent — ocean teal */
+    --accent:   #00A09E;
+    --accent-l: #22C0BE;
+    --accent-d: #006D6B;
+    --gold:     #FFD166;
+    --green:    #4CAF7B;
+    --mono:     "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --maxw:     1200px;
+    --r:        4px;
+  }
+
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--mono);
+    background: var(--dark);
+    color: var(--white);
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+  img { display: block; max-width: 100%; height: auto; }
+  a  { color: var(--accent-l); text-decoration: none; }
+
+  /* ══════════════ STAR SPARKLE ══════════════ */
+  star {
+    display: inline-block;
+    color: var(--gold);
+    filter: drop-shadow(0 0 4px rgba(255,209,102,.5));
+    animation: sparkle 2s ease-in-out infinite;
+  }
+  @keyframes sparkle {
+    0%,100% { opacity:1; }
+    50%      { opacity:.6; }
+  }
+
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--dark); }
+  ::-webkit-scrollbar-thumb { background: var(--d3); border-radius: 3px; }
+
+  /* TYPOGRAPHY */
+  h1, h2, h3, h4 { font-family: var(--mono); font-weight: 700; letter-spacing: -.02em; line-height: 1.2; }
+  h1 { font-size: clamp(2rem, 5vw, 3.8rem); }
+  h2 { font-size: clamp(1.5rem, 3.5vw, 2.4rem); margin-bottom: 24px; }
+  h3 { font-size: 1.15rem; }
+  p  { font-size: 1rem; color: var(--warmgray); max-width: 64ch; }
+
+  .section-label {
+    font-size: .72rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 12px;
+  }
+  .sep { width: 48px; height: 2px; background: var(--accent); border: none; margin: 24px auto; }
+  .section { padding: 96px 0; }
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
+  .center { text-align: center; margin: 0 auto; }
+
+  .reveal { opacity: 0; transform: translateY(30px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ─── BUTTONS ─── */
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 13px 30px; border-radius: 50px;
+    font-size: .95rem; font-weight: 600; font-family: var(--mono);
+    cursor: pointer; transition: background .2s, border-color .2s, color .2s;
+    text-decoration: none; border: 2px solid transparent;
+  }
+  .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .btn-primary:hover { background: var(--accent-d); border-color: var(--accent-d); }
+  .btn-outline  { background: transparent; color: var(--accent-l); border-color: var(--accent-l); }
+  .btn-outline:hover  { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+  .hero-phone {
+    font-size: 1.2rem; font-weight: 700; color: #fff; font-style: italic;
+    display: inline-block; position: relative;
+  }
+  .hero-phone::after {
+    content: attr(data-full);
+    position: absolute; top: 0; left: 100%;
+    white-space: nowrap; opacity: 0; transition: opacity .3s;
+    padding-left: 8px;
+  }
+  .hero-phone:hover::after { opacity: 1; }
+
+  .flash-call { transition: box-shadow .1s; }
+  .flash-call.flash { animation: callFlash 3s ease; }
+  @keyframes callFlash {
+    0%   { box-shadow: 0 0 0 0 var(--gold); }
+    30%  { box-shadow: 0 0 24px 8px var(--gold); }
+    100% { box-shadow: 0 0 0 0 transparent; }
+  }
+
+  /* ─── NAV ─── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+    padding: 16px 0;
+    background: rgba(11,34,51,.93);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--d3);
+    transition: box-shadow .3s;
+  }
+  nav.scrolled { box-shadow: 0 2px 20px rgba(0,0,0,.3); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; }
+  .nav-logo { font-size: 1.1rem; font-weight: 700; color: var(--white); text-decoration: none; }
+  .nav-logo span { color: var(--accent); }
+  .nav-links { display: flex; gap: 28px; list-style: none; }
+  .nav-links a {
+    font-size: .9rem; color: var(--midgray); text-decoration: none;
+    border-bottom: 2px solid transparent; padding-bottom: 2px;
+    transition: border-color .2s, color .2s;
+  }
+  .nav-links a:hover { color: var(--accent-l); border-color: var(--accent-l); }
+  .nav-links a.nav-cta {
+    background: var(--accent); color: #fff !important; border-radius: 50px;
+    padding: 8px 20px; border-bottom: none;
+  }
+  .nav-links a.nav-cta:hover { background: var(--accent-d); border-bottom: none; }
+  .nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 4px; }
+  .nav-toggle span { display: block; width: 22px; height: 2px; background: var(--warmgray); margin: 5px 0; }
+
+  /* ─── HERO ─── */
+  .hero {
+    position: relative; height: 100vh; min-height: 560px;
+    display: flex; align-items: center; justify-content: center; overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute; inset: 0; z-index: 0;
+    background: url('https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=1920') center/cover no-repeat;
+    transform: scale(1.06);
+    animation: heroZoom 22s ease-in-out infinite alternate;
+  }
+  @keyframes heroZoom { from { transform: scale(1.06); } to { transform: scale(1.12); } }
+  .hero-overlay {
+    position: absolute; inset: 0; z-index: 1;
+    background: linear-gradient(160deg, rgba(11,34,51,.87) 0%, rgba(26,59,76,.55) 60%, rgba(11,34,51,.75) 100%);
+  }
+  .hero-map {
+    position: absolute; bottom: 0; left: 0; right: 0; height: 200px; z-index: 1;
+  }
+  .hero-map iframe { width: 100%; height: 200px; border: none; }
+  .hero-content {
+    position: relative; z-index: 2; text-align: center; color: #fff;
+    padding: 0 24px 208px; max-width: 820px;
+  }
+  .hero-tag {
+    font-size: .72rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase;
+    color: #fff; background: rgba(0,160,158,.25);
+    display: inline-block; padding: 6px 20px; border-radius: 50px; margin-bottom: 22px;
+    border: 1px solid rgba(0,160,158,.4);
+  }
+  .hero h1 { color: #fff; font-size: clamp(2rem, 5vw, 3.8rem); }
+  .hero p  { color: rgba(238,244,248,.92); font-size: 1.1rem; margin: 16px auto 32px; max-width: 620px; }
+  .hero-cta { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 8px; }
+  .hero .btn {
+    color: #fff; border-color: rgba(238,244,248,.6);
+    background: rgba(255,255,255,.1); backdrop-filter: blur(4px);
+  }
+  .hero .btn:hover { background: rgba(255,255,255,.22); border-color: #fff; transform: translateY(-2px); }
+
+  /* ─── ABOUT ─── */
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
+  .about-img { width: 100%; aspect-ratio: 3/4; border-radius: var(--r); overflow: hidden; background: var(--d2); }
+  .about-img img { width: 100%; height: 100%; object-fit: cover; }
+  .about-stats { display: flex; gap: 32px; margin-top: 28px; }
+  .stat { text-align: left; }
+  .stat-val { font-size: 2rem; font-weight: 700; color: var(--accent); display: block; }
+  .stat-lbl { font-size: .82rem; color: var(--midgray); }
+
+  /* ─── SERVICES ─── */
+  .services { background: var(--d2); }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .card {
+    background: var(--d3); border-radius: var(--r); overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,.2);
+    transition: transform .2s, box-shadow .2s, border-color .2s;
+    border: 1px solid rgba(255,255,255,.06);
+  }
+  .card:hover { transform: translateY(-5px); box-shadow: 0 16px 40px rgba(0,0,0,.3); border-color: var(--accent); }
+  .card-img { height: 180px; overflow: hidden; background: var(--d3); }
+  .card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+  .card:hover .card-img img { transform: scale(1.08); }
+  .card-body { padding: 20px; }
+  .card-title { font-size: 1rem; font-weight: 700; margin-bottom: 6px; color: var(--white); }
+  .card-desc  { font-size: .875rem; color: var(--midgray); line-height: 1.55; }
+
+  /* ─── GALLERY ─── */
+  .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .gallery-grid .gallery-item:first-child { grid-column: span 2; grid-row: span 2; }
+  .gallery-item { overflow: hidden; border-radius: var(--r); background: var(--d2); }
+  .gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
+  .gallery-item:hover img { transform: scale(1.07); }
+
+  /* ─── WHY CHOOSE ─── */
+  .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .why-card {
+    background: var(--d3); border-radius: var(--r); padding: 32px;
+    text-align: center; border: 1px solid rgba(255,255,255,.05);
+  }
+  .why-card .yc-icon { font-size: 2.2rem; margin-bottom: 14px; }
+  .why-card h3 { font-size: 1rem; color: var(--white); margin-bottom: 8px; }
+  .why-card p  { font-size: .875rem; color: var(--midgray); }
+
+  /* ─── SERVICE ROWS ─── */
+  .services-list { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .service-row {
+    display: flex; align-items: flex-start; gap: 14px;
+    padding: 16px; background: var(--d3);
+    border-radius: var(--r); border: 1px solid rgba(255,255,255,.06);
+  }
+  .service-row .s-icon { font-size: 1.5rem; flex-shrink: 0; }
+  .service-row p { font-size: .875rem; color: var(--warmgray); margin: 0; }
+
+  /* ─── INFO BAND ─── */
+  .info-band { background: var(--d3); padding: 64px 0; border-top: 1px solid var(--d2); border-bottom: 1px solid var(--d2); }
+  .info-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+  .info-item { text-align: center; }
+  .info-icon { font-size: 2rem; margin-bottom: 14px; }
+  .info-item h3 { font-size: .95rem; color: var(--white); margin-bottom: 8px; }
+  .info-item p  { color: var(--midgray); font-size: .82rem; max-width: none; line-height: 1.5; }
+  .info-item a  { color: var(--accent-l); }
+  .info-item a:hover { color: #fff; }
+
+  /* ─── CONTACT ─── */
+  .contact { background: var(--dark); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+  .contact-card {
+    background: var(--d3); border-radius: var(--r);
+    padding: 40px; display: flex; flex-direction: column; gap: 24px;
+    border: 1px solid rgba(255,255,255,.06);
+  }
+  .contact-row { display: flex; gap: 16px; align-items: flex-start; }
+  .contact-icon {
+    flex-shrink: 0; width: 46px; height: 46px;
+    background: var(--accent); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; font-size: 1.2rem;
+  }
+  .contact-row h3 { font-size: .78rem; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); margin-bottom: 4px; }
+  .contact-row p  { font-size: .95rem; color: var(--white); max-width: none; }
+  .map-box { border-radius: var(--r); overflow: hidden; background: var(--d2); height: 420px; }
+  .map-box iframe { width: 100%; height: 100%; border: none; }
+
+  /* ─── FOOTER ─── */
+  footer { background: #060e18; color: var(--midgray); padding: 48px 0 32px; }
+  .footer-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 40px; }
+  .footer-brand { font-size: 1.5rem; font-weight: 700; color: #fff; letter-spacing: -.02em; }
+  .footer-brand span { color: var(--accent); }
+  .footer-links { display: flex; gap: 24px; list-style: none; }
+  .footer-links a { color: var(--midgray); text-decoration: none; transition: color .2s; }
+  .footer-links a:hover { color: #fff; }
+  .footer-rule { border: none; border-top: 1px solid #132740; margin: 0 0 24px 0; }
+  .footer-bottom { text-align: center; font-size: .82rem; color: #4a6080; }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 900px) {
+    .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+    .grid-3 { grid-template-columns: repeat(2, 1fr); }
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    .gallery-grid .gallery-item:first-child { grid-column: 1 / -1; grid-row: span 1; }
+    .info-grid, .why-grid { grid-template-columns: repeat(2, 1fr); }
+    .services-list { grid-template-columns: 1fr; }
+    .section { padding: 72px 0; }
+  }
+  @media (max-width: 600px) {
+    .grid-3, .info-grid, .why-grid, .services-list { grid-template-columns: 1fr; }
+    .nav-links { display: none; }
+    .nav-toggle { display: block; }
+    .nav-links.open {
+      display: flex; flex-direction: column; gap: 16px;
+      position: absolute; top: 60px; left: 0; right: 0;
+      background: var(--dark); padding: 20px 24px;
+      border-bottom: 1px solid var(--d3);
+      box-shadow: 0 4px 16px rgba(0,0,0,.3);
+    }
+    .hero-content { padding-bottom: 208px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="wrap">
+    <a href="#" class="nav-logo">Sunita <span>Braces</span></a>
+    <button class="nav-toggle" onclick="toggleNav()" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Visit Us</a></li>
+      <li><a href="tel:+917987194350" class="nav-cta">🦷 Call</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-map">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d47!2d75.8821!3d22.7129!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCrDQyJzEyLjAiTiA3wrA0Myc1NS41Ilcs!5e0!3m2!1sen!2sin!4v1758400000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Sunita Braces Dental Clinic — Indore"></iframe>
+  </div>
+  <div class="hero-content">
+    <p class="hero-tag">🦷 · Braces Specialist · Indore</p>
+    <h1>Your <star>Smile</star> Journey<br>Starts Here</h1>
+    <p>Sunita Braces Multispeciality Dental Clinic — led by <star>Dr. Sunita</star>, our orthodontics specialist providing expert braces, RCT, and standalone dental care from the heart of Anil Nagar, MR-9.</p>
+    <p style="margin:0 auto 28px;font-size:.98rem;color:rgba(238,244,248,.82)">
+      📞 Call <em class="hero-phone" data-full="+91 79871 94350">+91 <em>79871</em> 94350</em> — Book Now
+    </p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn flash-call">📞 Book Appointment →</a>
+      <a href="https://maps.google.com/?q=Sunita+Braces+Multispeciality+Dental+Clinic+Anil+Nagar+MR9+Indore" class="btn btn-outline" target="_blank" rel="noopener">📍 View on Google Maps →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="reveal">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=900&q=80" alt="Modern dental clinic" loading="lazy">
+        </div>
+      </div>
+      <div class="reveal" style="transition-delay:.1s">
+        <p class="section-label">Our Story</p>
+        <h2>Driven by Precision — Designed for <star>Comfort</star></h2>
+        <p>Sunita Braces Multispeciality Dental Clinic opened its doors to Indore families in Anil Nagar, right on MR-9 Road near Barfani Dham — in response to the city's growing demand for sub-specialty dental care. Founded and led by <star>Dr. Sunita</star>, who specialises in orthodontics and braces correction.</p>
+        <p style="margin-top:16px">Our landmark 4.9 ★ Google rating reflects over 88 reviews from patients who experienced our hands-on, explanation-first approach. Every visit begins with a clear plan — because informed patients make better decisions.</p>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-val">4.9 ★</span><span class="stat-lbl">Google Rating</span></div>
+          <div class="stat"><span class="stat-val">88+</span><span class="stat-lbl">Reviews</span></div>
+          <div class="stat"><span class="stat-val">Dr. Sunita</span><span class="stat-lbl">Founder / Lead</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services" id="services">
+  <div class="wrap">
+    <div class="center reveal">
+      <p class="section-label">Our Treatments</p>
+      <h2>Comprehensive <star>Dental</star> Services</h2>
+      <hr class="sep">
+    </div>
+    <div class="grid-3">
+      <div class="card reveal">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1588776814546-ec7e61d2b8b9?w=600&q=80" alt="Orthodontic braces" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-title">😁 Composite &amp; Metal Braces</div>
+          <div class="card-desc">Traditional metal, ceramic, and clear aligner options for children and adults with custom retention planning.</div>
+        </div>
+      </div>
+      <div class="card reveal" style="transition-delay:.05s">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&q=80" alt="Root canal treatment" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-title">🔬 Root Canal (RCT)</div>
+          <div class="card-desc">Pain-free RCT with single-visit capability — rotary endodontics combined with digital precision X-ray diagnostics.</div>
+        </div>
+      </div>
+      <div class="card reveal" style="transition-delay:.1s">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80" alt="Dental cleaning" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-title">✨ Scaling &amp; Polishing</div>
+          <div class="card-desc">WHO-compliant ultrasonic scaling and stain removal for fresh breath and a cleaner smile — done by a hygienist.</div>
+        </div>
+      </div>
+      <div class="card reveal">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600&q=80" alt="Tooth extraction" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-title">🦷 Wisdom Tooth Removal</div>
+          <div class="card-desc">Safe and minimally invasive extraction for impacted or erupting wisdom teeth with post-op recovery guidance.</div>
+        </div>
+      </div>
+      <div class="card reveal" style="transition-delay:.05s">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=600&q=80" alt="Dental checkup" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-title">🩺 Oral Checkup</div>
+          <div class="card-desc">Complete mouth inspection with OPG imaging, cavity detection, and a full written report with options and costs.</div>
+        </div>
+      </div>
+      <div class="card reveal" style="transition-delay:.1s">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9781?w=600&q=80" alt="Filling and restoration" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-title">🦴 Tooth Filling &amp; Repair</div>
+          <div class="card-desc">Composite resin fillings, enamel bonding, and chip repair — tooth-colour matched to restores natural appearance.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section" id="why" style="background:var(--d2);">
+  <div class="wrap">
+    <div class="center reveal">
+      <p class="section-label">Why Sunita Braces</p>
+      <h2>5 Reasons to <star>Choose</star> Us</h2>
+      <hr class="sep">
+    </div>
+    <div class="why-grid" style="margin-top:40px">
+      <div class="why-card reveal">
+        <div class="yc-icon">🌟</div>
+        <h3>4.9 ★ Trust Score</h3>
+        <p>Earned from 88+ genuine patients across Google Maps and local recommendations.</p>
+      </div>
+      <div class="why-card reveal" style="transition-delay:.06s">
+        <div class="yc-icon">🦷</div>
+        <h3>Braces Specialist</h3>
+        <p>Dr. Sunita's sub-specialist expertise in orthodontics means expert, focused correction every time.</p>
+      </div>
+      <div class="why-card reveal" style="transition-delay:.12s">
+        <div class="yc-icon">📍</div>
+        <h3>MR-9 Road Anil Nagar</h3>
+        <p>Easily reachable near Barfani Dham — Indore families know the landmark. No travel stress.</p>
+      </div>
+      <div class="why-card reveal" style="transition-delay:.18s">
+        <div class="yc-icon">📋</div>
+        <h3>Complete Treatment Plans</h3>
+        <p>No hidden surprises — every procedure comes with a clearly itemised estimate and a full explanation.</p>
+      </div>
+      <div class="why-card reveal" style="transition-delay:.24s">
+        <div class="yc-icon">🤝</div>
+        <h3>Small-Clinic, Care First</h3>
+        <p>No corporate conveyor-belt — Dr. Sunita personally oversees every case from first consultation to final review.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+  <div class="wrap">
+    <div class="center reveal" style="margin-bottom:40px">
+      <p class="section-label">Gallery</p>
+      <h2>Inside Sunita <star>Braces</star></h2>
+      <hr class="sep">
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=800&q=80" alt="Dental equipment" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&q=80" alt="Reception" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&q=80" alt="Treatment area" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1588776814546-ec7e61d2b8b9?w=600&q=80" alt="Orthodontic braces" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9781?w=600&q=80" alt="Patient consultation" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- INFO BAND -->
+<div class="info-band">
+  <div class="wrap">
+    <div class="info-grid">
+      <div class="info-item reveal">
+        <div class="info-icon">📍</div>
+        <h3>Anil Nagar · MR-9 Road</h3>
+        <p>Near Barfani Dham · Indore · Easily landmarked</p>
+      </div>
+      <div class="info-item reveal" style="transition-delay:.05s">
+        <div class="info-icon">🕐</div>
+        <h3>10:00 AM – 8:30 PM</h3>
+        <p>Daily · Walk-ins welcome · Book to beat the queue</p>
+      </div>
+      <div class="info-item reveal" style="transition-delay:.1s">
+        <div class="info-icon">⭐</div>
+        <h3>4.9 ★ Google Rating</h3>
+        <p>88+ genuine patient reviews speaking for the clinic</p>
+      </div>
+      <div class="info-item reveal" style="transition-delay:.15s">
+        <div class="info-icon">😁</div>
+        <h3>Braces Specialist</h3>
+        <p>Orthodontics · RCT · Check-ups · Extraction · Filling</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <div class="center reveal" style="margin-bottom:48px">
+      <p class="section-label">Plan Your Visit</p>
+      <h2>Visit Sunita Braces</h2>
+      <hr class="sep">
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card reveal">
+        <div class="contact-row">
+          <div class="contact-icon">📍</div>
+          <div><h3>Address</h3><p>113 Anil Nagar, MR 9 Rd, near Barfani Dham · Indore</p></div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">📞</div>
+          <div><h3>Phone</h3>
+            <p><a href="tel:+917987194350" style="font-weight:700;font-size:1.1rem">+91 79871 94350</a><br><span style="font-size:.78rem;color:var(--midgray)">© Sunita Braces Multispeciality Dental Clinic &nbsp;·&nbsp; Dr. Sunita · Indore</span></p>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">🕐</div>
+          <div><h3>Hours</h3><p>Daily: 10:00 AM – 8:30 PM</p></div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">⭐</div>
+          <div><h3>Rating</h3><p>4.9 ★ · Google Maps · Anil Nagar, MR-9</p></div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">🤝</div>
+          <div><h3>Specialist</h3><p>Braces-focused orthodontics by Dr. Sunita — book your no-obligation consultation.</p></div>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px">
+          <a href="tel:+917987194350" class="btn btn-primary flash-call">📞 Book Consultation</a>
+          <a href="https://maps.google.com/?q=Sunita+Braces+Multispeciality+Dental+Clinic+Anil+Nagar+MR9+Indore" class="btn btn-outline" target="_blank" rel="noopener">📍 Google Maps →</a>
+        </div>
+      </div>
+      <div class="map-box reveal">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d47!2d75.8821!3d22.7129!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCrDQyJzEyLjAiTiA3wrA0Myc1NS41Ilcs!5e0!3m2!1sen!2sin!4v1758400000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Sunita Braces Clinic map"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BRAND TRUST -->
+<section style="background:var(--d2);padding:40px 0;border-top:1px solid var(--d3)">
+  <div class="wrap" style="text-align:center">
+    <p class="section-label">Why Sunita Braces</p>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:48px;margin-top:24px">
+      <div class="reveal">
+        <div style="font-size:2rem;font-weight:800;color:var(--accent)">4.9 ★</div>
+        <div style="font-size:.84rem;color:var(--midgray);margin-top:4px">Google Rating</div>
+      </div>
+      <div class="reveal" style="transition-delay:.06s">
+        <div style="font-size:2rem;font-weight:800;color:var(--accent)">88+</div>
+        <div style="font-size:.84rem;color:var(--midgray);margin-top:4px">Patient Reviews</div>
+      </div>
+      <div class="reveal" style="transition-delay:.12s">
+        <div style="font-size:2rem;font-weight:800;color:var(--accent)">Mr. Sunita</div>
+        <div style="font-size:.84rem;color:var(--midgray);margin-top:4px">Founding Orthodontist</div>
+      </div>
+      <div class="reveal" style="transition-delay:.18s">
+        <div style="font-size:2rem;font-weight:800;color:var(--accent)">10+ hrs</div>
+        <div style="font-size:.84rem;color:var(--midgray);margin-top:4px">Daily Service Hours</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">Sunita <span>Braces</span></div>
+        <p style="color:var(--midgray);margin-top:12px;font-size:.88rem">Multispeciality Dental Clinic · Indore</p>
+        <p style="margin-top:8px"><a href="tel:+917987194350" style="color:var(--accent-l);font-weight:600">+91 79871 94350</a></p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Visit Us</a></li>
+      </ul>
+    </div>
+    <hr class="footer-rule">
+    <p class="footer-bottom">© 2026 Sunita Braces Multispeciality Dental Clinic, Indore. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 40); }, { passive: true });
+  function toggleNav() { document.getElementById('navLinks').classList.toggle('open'); }
+
+  document.querySelectorAll('.flash-call').forEach(el => {
+    el.addEventListener('click', e => {
+      el.classList.add('flash');
+      setTimeout(() => el.classList.remove('flash'), 3000);
+    });
+  });
+
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+  reveals.forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
